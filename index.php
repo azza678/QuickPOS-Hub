@@ -310,15 +310,41 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 <!-- FOOTER SECTION -->
 <footer class="footer">
-    <div class="container footer-content">
+    <div class="container">
 
-        <a href="#home" class="logo">Quick<span>POS</span></a>
+        <div class="footer-content">
 
-        <p>Smart solutions for modern businesses.</p>
+            <div class="footer-brand">
+                <a href="#home" class="logo">Quick<span>POS</span></a>
+                <p>Smart solutions for modern businesses.</p>
+            </div>
 
-        <p class="copyright">
-            &copy; <?= date("Y") ?> QuickPOS. All rights reserved.
-        </p>
+            <div class="footer-navigation">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">
+                &copy; <?= date("Y") ?> QuickPOS. All rights reserved.
+            </p>
+        </div>
 
     </div>
 </footer>
