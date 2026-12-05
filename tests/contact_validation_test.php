@@ -77,7 +77,7 @@ $errors = validateContactForm(
     "aqsa@example.com",
     "Hello QuickPOS"
 );
-runTest("Valid contact details are accepted", $errors, 1);
+runTest("Valid contact details are accepted", $errors, 0);
 
 // Test 8: All fields invalid
 $errors = validateContactForm(
